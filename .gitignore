@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# Environment
+.env
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Results and figures (regenerate by running experiments)
+results/
+figures/
+*.zip
+
+# API keys / secrets
+*.env
